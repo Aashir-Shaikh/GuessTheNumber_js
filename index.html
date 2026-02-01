@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+    <link rel="icon" type="image/png" href="./Images/logo.png">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="game-panel">
+            <h1>Enter your Number</h1>
+            <div class="score-display">Score: <span id="currentScore">20</span></div>
+            <div class="input-section">
+                <input type="number" id="guessInput" placeholder="Enter a number 0-9" min="0" max="9">
+            </div>
+            <div class="button-group">
+                <button id="checkButton" onclick="submitGuess()">Check</button>
+                <button id="retryButton" onclick="restartGame()">Try Again</button>
+            </div>
+            <div class="feedback" id="feedbackMessage"></div>
+        </div>
+        <div class="image-panel"></div>
+
+        <script src="./script.js"></script>
+</body>
+
+</html>
